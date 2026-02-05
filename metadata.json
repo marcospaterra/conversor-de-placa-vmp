@@ -1,0 +1,7 @@
+{
+  "name": "Conversor de Placas Mercosul",
+  "description": "Uma ferramenta moderna e intuitiva para converter placas brasileiras do formato antigo (Cinza) para o novo padrão Mercosul e vice-versa, com suporte a reconhecimento de imagem via IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
